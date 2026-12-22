@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PC Care Pro v2.9.7 — Cứu Ổ C Đầy Vì Zalo, Khóa Thư Mục &amp; Chăm Sóc Windows</title>
+  <meta name="description" content="Trợ lý chăm sóc Windows 10/11 chạy 100% cục bộ: Chuyển trọn bộ Zalo sang ổ D/E giữ nguyên tin nhắn, Khóa thư mục bằng mật khẩu, Dọn rác 12 nhóm &amp; Sửa lỗi văn phòng 1-Click." />
+  <link rel="icon" type="image/png" href="assets/pccare-logo.png" />
+  <style>
+    :root {
+      --bg: #070d1a;
+      --bg-card: #0f172a;
+      --bg-sub: #162038;
+      --border: rgba(148, 163, 184, 0.18);
+      --primary: #38bdf8;
+      --primary-strong: #0ea5e9;
+      --accent: #818cf8;
+      --success: #22c55e;
+      --warning: #f59e0b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      background:
+        radial-gradient(900px 480px at 50% -100px, rgba(56, 189, 248, 0.18), transparent 70%),
+        radial-gradient(600px 400px at 90% 20%, rgba(129, 140, 248, 0.10), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+    /* NAV */
+    nav {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(7, 13, 26, 0.86);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 64px; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; color: var(--text); }
+    .brand img { width: 32px; height: 32px; border-radius: 8px; }
+    .ver-pill {
+      font-size: 11px; font-weight: 800; color: var(--primary);
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 2px 8px; border-radius: 99px;
+    }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 14px; font-weight: 600; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 12px; font-weight: 700; font-size: 14.5px;
+      border: 1px solid transparent; cursor: pointer; transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      text-decoration: none !important;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(135deg, #0ea5e9, #3b82f6);
+      color: #ffffff;
+      box-shadow: 0 8px 24px rgba(14, 165, 233, 0.35);
+    }
+    .btn-primary:hover { box-shadow: 0 12px 30px rgba(14, 165, 233, 0.48); }
+    .btn-outline {
+      background: rgba(30, 41, 59, 0.7);
+      border-color: var(--border);
+      color: var(--text);
+    }
+    .btn-outline:hover { border-color: rgba(56, 189, 248, 0.5); background: rgba(30, 41, 59, 0.95); }
+    .btn-sm { padding: 8px 14px; font-size: 13px; border-radius: 9px; }
+
+    /* HERO */
+    .hero { padding: 64px 0 44px; text-align: center; }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 12.5px; font-weight: 700; color: #7dd3fc;
+      background: rgba(14, 165, 233, 0.12); border: 1px solid rgba(56, 189, 248, 0.32);
+      padding: 6px 14px; border-radius: 99px; margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 50px);
+      line-height: 1.18; font-weight: 800; letter-spacing: -0.02em;
+      max-width: 860px; margin: 0 auto 16px;
+    }
+    .hero h1 span {
+      background: linear-gradient(90deg, #38bdf8, #818cf8);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero p.lead {
+      font-size: 16.5px; color: var(--muted); max-width: 720px; margin: 0 auto 26px;
+    }
+    .hero-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+    .trust-pills {
+      display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;
+      font-size: 12.5px; color: #cbd5e1; margin-bottom: 34px;
+    }
+    .trust-pills span {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 4px 10px; border-radius: 99px;
+      background: rgba(15, 23, 42, 0.8); border: 1px solid var(--border);
+    }
+    .hero-frame {
+      border-radius: 18px; overflow: hidden;
+      border: 1.5px solid rgba(56, 189, 248, 0.35);
+      box-shadow: 0 24px 70px rgba(2, 6, 23, 0.85), 0 0 40px rgba(14, 165, 233, 0.14);
+      background: var(--bg-card);
+    }
+    .hero-frame img { width: 100%; display: block; cursor: zoom-in; }
+
+    /* OFFICIAL NOTICE */
+    .official-bar {
+      margin: 26px auto 0; max-width: 880px;
+      padding: 12px 16px; border-radius: 12px;
+      background: rgba(34, 197, 94, 0.09); border: 1px solid rgba(34, 197, 94, 0.35);
+      font-size: 13px; color: #dcfce7; text-align: left;
+    }
+
+    /* SECTIONS */
+    section { padding: 56px 0; }
+    .sec-head { text-align: center; max-width: 720px; margin: 0 auto 36px; }
+    .sec-head h2 { font-size: clamp(24px, 3.5vw, 34px); font-weight: 800; margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); font-size: 15px; }
+
+    /* SHOWCASE 2x2 */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 20px;
+    }
+    .shot-card { padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+    .shot-card img {
+      width: 100%; border-radius: 10px; border: 1px solid var(--border);
+      display: block; cursor: zoom-in;
+    }
+    .shot-card h3 { font-size: 16.5px; font-weight: 800; color: var(--text); }
+    .shot-card p { font-size: 13.5px; color: var(--muted); }
+    .tag {
+      display: inline-block; font-size: 11px; font-weight: 800; padding: 2px 9px;
+      border-radius: 99px; margin-bottom: 6px;
+    }
+    .tag-free { background: rgba(34, 197, 94, 0.16); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.35); }
+    .tag-pro { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.35); }
+
+    /* MODULES */
+    .mod-card h3 { font-size: 15.5px; font-weight: 800; margin-bottom: 8px; color: var(--primary); }
+    .mod-card ul { list-style: none; font-size: 13.5px; color: #cbd5e1; display: flex; flex-direction: column; gap: 6px; }
+    .mod-card li::before { content: "✓ "; color: var(--success); font-weight: 800; }
+
+    /* SECURITY / DOWNLOAD BOX */
+    .sec-box {
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.96), rgba(15, 23, 42, 0.78));
+      border: 1.5px solid rgba(56, 189, 248, 0.35);
+      border-radius: 18px; padding: 26px;
+    }
+    .dl-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      padding: 14px 16px; border-radius: 12px;
+      background: var(--bg-sub); border: 1px solid var(--border); margin-bottom: 12px;
+    }
+    .hash-code {
+      display: inline-block; font-family: Consolas, ui-monospace, monospace;
+      font-size: 11.5px; color: #7dd3fc; word-break: break-all;
+      background: rgba(2, 6, 23, 0.75); padding: 4px 8px; border-radius: 6px; margin-top: 4px;
+    }
+    .smartscreen-note {
+      margin-top: 16px; padding: 14px 16px; border-radius: 12px;
+      background: rgba(245, 158, 11, 0.10); border: 1px solid rgba(245, 158, 11, 0.38);
+      font-size: 13.5px; color: #fef3c7;
+    }
+
+    /* PRICING */
+    .price-card { display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+    .price-card.featured {
+      border: 2px solid var(--primary);
+      background: linear-gradient(180deg, rgba(14, 165, 233, 0.12), rgba(15, 23, 42, 0.95));
+      box-shadow: 0 14px 40px rgba(14, 165, 233, 0.16);
+    }
+    .price-val { font-size: 32px; font-weight: 800; color: var(--primary); margin: 6px 0; }
+    .price-val small { font-size: 13px; color: var(--muted); font-weight: 600; }
+
+    /* FAQ */
+    details {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px 18px; margin-bottom: 10px;
+    }
+    summary { font-weight: 700; font-size: 14.5px; cursor: pointer; }
+    details p { margin-top: 10px; font-size: 13.5px; color: var(--muted); }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border); padding: 32px 0 42px;
+      text-align: center; color: var(--muted); font-size: 13px;
+    }
+
+    /* LIGHTBOX */
+    #lightbox {
+      display: none; position: fixed; inset: 0; z-index: 100;
+      background: rgba(2, 6, 23, 0.92); align-items: center; justify-content: center; padding: 20px;
+      cursor: zoom-out;
+    }
+    #lightbox.show { display: flex; }
+    #lightbox img { max-width: 96vw; max-height: 92vh; border-radius: 12px; border: 1px solid var(--border); }
+
+    @media (max-width: 820px) {
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <div class="brand">
+        <img src="assets/pccare-logo.png" alt="PC Care Pro" />
+        <span>PC CARE PRO</span>
+        <span class="ver-pill">v2.9.7</span>
+      </div>
+      <div class="nav-links">
+        <a href="#features">Tính năng</a>
+        <a href="#modules">6 Module</a>
+        <a href="#download">Tải &amp; Bảo mật</a>
+        <a href="#pricing">Bảng giá</a>
+        <a href="#faq">Hỏi đáp</a>
+      </div>
+      <a class="btn btn-primary btn-sm" href="https://github.com/tainv2508-ctrl/pccarepro-releases/releases/latest/download/PCCarePro_Setup.exe">
+        ⬇ Tải Miễn Phí
+      </a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-eyebrow">🛡️ 100% Cục bộ trên Windows • Không quảng cáo • Tặng 7 ngày dùng thử PRO</div>
+      <h1>Cứu Ổ C Đầy Vì Zalo, <span>Khóa Thư Mục Mật Khẩu</span> &amp; Tối Ưu Windows 1-Click</h1>
+      <p class="lead">
+        Phần mềm chăm sóc máy tính thiết kế riêng cho dân văn phòng &amp; người dùng Windows Việt Nam.
+        Chuyển trọn bộ Zalo sang ổ D/E giữ nguyên 100% tin nhắn, khóa dữ liệu ngay ngoài File Explorer,
+        dọn rác sâu 12 nhóm và sửa lỗi máy in LAN chỉ với 1 cú bấm.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/tainv2508-ctrl/pccarepro-releases/releases/latest/download/PCCarePro_Setup.exe">
+          ⬇ Tải PC Care Pro v2.9.7 (9.97 MB • Miễn Phí)
+        </a>
+        <a class="btn btn-outline" href="https://github.com/tainv2508-ctrl/pccarepro-releases" target="_blank" rel="noopener">
+          ⭐ Xem trên GitHub &amp; SHA-256
+        </a>
+      </div>
+      <div class="trust-pills">
+        <span>✅ Windows 10 / 11 (64-bit)</span>
+        <span>✅ Không cần nhắn Zalo để tải</span>
+        <span>✅ Cập nhật tự động qua GitHub + SHA-256</span>
+        <span>✅ Mở khóa thư mục Free 100% trọn đời</span>
+      </div>
+
+      <div class="hero-frame">
+        <img src="assets/hero-dashboard.jpg" alt="Giao diện chính PC Care Pro v2.9.7" onclick="openLightbox(this.src)" />
+      </div>
+
+      <div class="official-bar">
+        <b>🔒 Kênh phát hành chính thức duy nhất:</b> Mọi bản cài đặt và cập nhật tự động của PC Care Pro chỉ được phát hành tại
+        <a href="https://github.com/tainv2508-ctrl/pccarepro-releases/releases/latest" target="_blank" rel="noopener"><b>github.com/tainv2508-ctrl/pccarepro-releases</b></a>
+        kèm kiểm tra toàn vẹn mã băm <b>SHA-256</b>. Tuyệt đối không cài đặt bản đóng gói lại từ nguồn lạ.
+      </div>
+    </div>
+  </header>
+
+  <section id="features">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Giải quyết đúng những nỗi đau thực tế nhất trên Windows</h2>
+        <p>Chạy nhẹ nhàng trực tiếp trên máy bạn (RAM tối thiểu 4 GB), không quảng cáo, không đụng dữ liệu cá nhân.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card shot-card">
+          <img src="assets/feature-zalo.jpg" alt="Chuyển Zalo sang ổ D/E" onclick="openLightbox(this.src)" />
+          <div>
+            <span class="tag tag-free">MIỄN PHÍ TRỌN ĐỜI</span>
+            <h3>Chuyển Trọn Bộ Zalo Từ Ổ C Sang Ổ D/E (NTFS Junction)</h3>
+            <p>Cứu nguy ổ C báo đỏ do Zalo phình 20–80 GB mà vẫn giữ nguyên 100% lịch sử chat, hình ảnh và tệp đã nhận. Tích hợp thêm công cụ quét chính xác ảnh/video/tài liệu trùng lặp theo 3-Stage Hash.</p>
+          </div>
+        </div>
+        <div class="card shot-card">
+          <img src="assets/feature-vault.jpg" alt="Két Khóa Thư Mục Riêng Tư" onclick="openLightbox(this.src)" />
+          <div>
+            <span class="tag tag-pro">MỞ KHÓA FREE 100% TRỌN ĐỜI</span>
+            <h3>Két Khóa Thư Mục Bằng Mật Khẩu Ngay Ngoài File Explorer</h3>
+            <p>Mã hóa chuẩn bảo mật PBKDF2-HMAC-SHA256 + BLAKE2b chỉ trong 1 giây, giữ nguyên biểu tượng Ổ khóa ngoài Explorer. Tự cấp Mã Khôi Phục Khẩn Cấp gửi thẳng vào Zalo Cloud hoặc Google Drive — không bao giờ sợ quên mật khẩu.</p>
+          </div>
+        </div>
+        <div class="card shot-card">
+          <img src="assets/feature-cleaner.jpg" alt="Dọn Rác Sâu 12 Nhóm" onclick="openLightbox(this.src)" />
+          <div>
+            <span class="tag tag-pro">AN TOÀN 100%</span>
+            <h3>Dọn Rác Sâu 12 Nhóm (Chrome, Zalo, CapCut, Telegram...)</h3>
+            <p>Tự nhận diện ứng dụng đang mở để không làm đơ trình duyệt hay mất phiên làm việc, mặc định giữ lại Thùng rác và tuyệt đối không xóa ảnh, tài liệu Word/Excel hay mật khẩu trình duyệt.</p>
+          </div>
+        </div>
+        <div class="card shot-card">
+          <img src="assets/feature-themes.jpg" alt="Giao diện VIP PC Care Pro" onclick="openLightbox(this.src)" />
+          <div>
+            <span class="tag tag-pro">3 FREE + 6 GIAO DIỆN VIP</span>
+            <h3>Giao Diện Tiếng Việt Hiện Đại &amp; Tự Cứu RAM 24/7</h3>
+            <p>Chấm điểm sức khỏe máy /100 theo thời gian thực, tự động giải phóng RAM khi quá tải không tắt app đang dùng, chống mòn SSD và hỗ trợ 9 giao diện (Tối, Sáng, Xanh Bạc Hà, Hồng Phấn Pastel, Hoàng Gia 24K...).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="modules" style="padding-top:16px;">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Trọn bộ 6 Module trong một phần mềm gọn nhẹ 9.97 MB</h2>
+        <p>Tất cả công cụ cần thiết cho máy tính cá nhân &amp; văn phòng, sắp xếp khoa học dễ dùng cho cả người không rành IT.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card mod-card">
+          <h3>1. Tổng Quan &amp; RAM 24/7</h3>
+          <ul>
+            <li>Chấm điểm sức khỏe máy (/100)</li>
+            <li>Tối ưu toàn diện 1-Click an toàn</li>
+            <li>Tự cứu RAM khi quá tải 75–90%</li>
+            <li>Theo dõi Pin, GPU &amp; Chống mòn SSD</li>
+          </ul>
+        </div>
+        <div class="card mod-card">
+          <h3>2. Cấp Cứu &amp; Khóa Thư Mục</h3>
+          <ul>
+            <li>Két khóa thư mục bằng mật khẩu</li>
+            <li>Sửa lỗi Taskbar, Icon trắng, Máy in LAN</li>
+            <li>Chủ động chặn/bật Windows Update</li>
+            <li>Tạo Điểm Khôi Phục &amp; Sao lưu BitLocker</li>
+          </ul>
+        </div>
+        <div class="card mod-card">
+          <h3>3. Dọn Rác &amp; Tăng Tốc</h3>
+          <ul>
+            <li>Dọn rác sâu 12 nhóm ứng dụng</li>
+            <li>Bảo vệ trình duyệt &amp; Zalo đang mở</li>
+            <li>10 nút gạt tăng tốc Windows (Free)</li>
+            <li>Quản lý Startup tự khởi động (Free)</li>
+          </ul>
+        </div>
+        <div class="card mod-card">
+          <h3>4. Ổ Đĩa, Trùng Lặp &amp; Zalo</h3>
+          <ul>
+            <li>Chuyển trọn bộ Zalo sang ổ D/E (Free)</li>
+            <li>Dò &amp; dọn tệp trùng lặp 3-Stage Hash</li>
+            <li>Top 5 ứng dụng ngốn RAM &gt;150 MB (Free)</li>
+            <li>Quét tệp tin nặng &gt;100 MB (Free)</li>
+          </ul>
+        </div>
+        <div class="card mod-card">
+          <h3>5. Mạng &amp; Đổi DNS</h3>
+          <ul>
+            <li>Đo độ trễ Ping mạng thực tế</li>
+            <li>Đổi nhanh DNS Cloudflare / Google</li>
+            <li>Làm mới bộ đệm mạng 1-Click</li>
+          </ul>
+        </div>
+        <div class="card mod-card">
+          <h3>6. Trợ Lý AI &amp; Cập Nhật GitHub</h3>
+          <ul>
+            <li>Trợ Lý AI chẩn đoán lỗi &amp; FAQ</li>
+            <li>Cập nhật tự động qua GitHub + SHA-256</li>
+            <li>Tùy chọn trì hoãn 7 ngày / 1 tháng / 3 tháng</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Tải về chính thức &amp; Minh bạch bảo mật (v2.9.7)</h2>
+        <p>Mọi tệp cài đặt đều có mã kiểm tra toàn vẹn SHA-256 và đường dẫn đối chiếu trực tiếp trên VirusTotal.</p>
+      </div>
+      <div class="sec-box">
+        <div class="dl-row">
+          <div style="flex:1;min-width:260px;">
+            <div style="font-weight:800;font-size:15.5px;">📦 PCCarePro_Setup.exe <span style="color:var(--success);font-size:12.5px;">(9.97 MB • Khuyên dùng)</span></div>
+            <div style="font-size:12.5px;color:var(--muted);">Bộ cài đặt 1-Click chuẩn Windows 10/11 — tặng sẵn 7 ngày trải nghiệm full PRO.</div>
+            <div class="hash-code" id="hashSetup">d51fa6eff25c543c49e52840a009cfde2dfd907e5adae167906d5f980b92cdb1</div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-outline btn-sm" onclick="copyHash('hashSetup', this)">📋 Copy SHA-256</button>
+            <a class="btn btn-outline btn-sm" href="https://www.virustotal.com/gui/file/d51fa6eff25c543c49e52840a009cfde2dfd907e5adae167906d5f980b92cdb1" target="_blank" rel="noopener">🔍 VirusTotal</a>
+            <a class="btn btn-primary btn-sm" href="https://github.com/tainv2508-ctrl/pccarepro-releases/releases/latest/download/PCCarePro_Setup.exe">⬇ Tải bộ cài (.EXE)</a>
+          </div>
+        </div>
+
+        <div class="dl-row">
+          <div style="flex:1;min-width:260px;">
+            <div style="font-weight:800;font-size:15.5px;">🗂️ PCCarePro_Update.zip <span style="color:var(--muted);font-size:12.5px;">(9.88 MB • Portable)</span></div>
+            <div style="font-size:12.5px;color:var(--muted);">Gói nén chạy trực tiếp không cần cài đặt (cũng là gói dùng cho kênh cập nhật tự động GitHub).</div>
+            <div class="hash-code" id="hashZip">7e43981c6267b7ea05e32620f349d694009651969d98d4f86e7efe0b7a381054</div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-outline btn-sm" onclick="copyHash('hashZip', this)">📋 Copy SHA-256</button>
+            <a class="btn btn-outline btn-sm" href="https://www.virustotal.com/gui/file/7e43981c6267b7ea05e32620f349d694009651969d98d4f86e7efe0b7a381054" target="_blank" rel="noopener">🔍 VirusTotal</a>
+            <a class="btn btn-outline btn-sm" href="https://github.com/tainv2508-ctrl/pccarepro-releases/releases/latest/download/PCCarePro_Update.zip">⬇ Tải bản (.ZIP)</a>
+          </div>
+        </div>
+
+        <div class="smartscreen-note">
+          <b>ℹ️ Hướng dẫn khi Windows hiện màn hình xanh SmartScreen ở lần chạy đầu:</b><br />
+          Vì phần mềm được phát hành độc lập và chưa mua chứng chỉ ký số trả phí (EV Code Signing), Windows có thể hiển thị cảnh báo
+          <i>"Windows protected your PC"</i>. Bạn có thể tự kiểm tra SHA-256 bằng lệnh <code>certutil -hashfile PCCarePro_Setup.exe SHA256</code>
+          hoặc xem báo cáo VirusTotal phía trên, sau đó bấm <b>More info (Thông tin thêm)</b> &rarr; <b>Run anyway (Vẫn chạy)</b> để cài đặt bình thường.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" style="padding-top:16px;">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Dùng miễn phí trước — chỉ nâng cấp khi thấy xứng đáng</h2>
+        <p>Mọi máy cài mới đều được tặng sẵn <b>7 ngày dùng thử PRO đầy đủ</b> và giữ miễn phí trọn đời các công cụ cốt lõi.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card price-card">
+          <div>
+            <span class="tag tag-free">MIỄN PHÍ TRỌN ĐỜI</span>
+            <h3>Bản Free + 7 Ngày PRO</h3>
+            <div class="price-val">0đ <small>/ trọn đời</small></div>
+            <ul style="list-style:none;font-size:13.5px;color:#cbd5e1;display:flex;flex-direction:column;gap:7px;margin-top:10px;">
+              <li>✓ Tặng 7 ngày trải nghiệm 100% tính năng PRO</li>
+              <li>✓ Chuyển trọn bộ Zalo sang ổ D/E miễn phí</li>
+              <li>✓ 10 nút gạt tăng tốc &amp; Quản lý Startup</li>
+              <li>✓ Top 5 app ngốn RAM &amp; Quét tệp nặng</li>
+              <li>✓ Mở khóa thư mục đã khóa miễn phí trọn đời</li>
+            </ul>
+          </div>
+          <a class="btn btn-outline" href="https://github.com/tainv2508-ctrl/pccarepro-releases/releases/latest/download/PCCarePro_Setup.exe">⬇ Tải về dùng ngay</a>
+        </div>
+
+        <div class="card price-card">
+          <div>
+            <span class="tag tag-pro">DỄ TRẢI NGHIỆM</span>
+            <h3>Gói PRO 1 Năm</h3>
+            <div class="price-val">79.000đ <small>/ năm (~6.600đ/tháng)</small></div>
+            <ul style="list-style:none;font-size:13.5px;color:#cbd5e1;display:flex;flex-direction:column;gap:7px;margin-top:10px;">
+              <li>✓ Mở khóa 100% tính năng PRO trong 1 năm</li>
+              <li>✓ Chăm sóc 1-Click, Tự cứu RAM 24/7, Dọn rác 12 nhóm</li>
+              <li>✓ Khóa thư mục mật khẩu &amp; Dọn tệp trùng lặp</li>
+              <li>✓ Sửa lỗi máy in LAN, chặn Update, 6 giao diện VIP</li>
+              <li>✓ Cập nhật miễn phí qua GitHub &amp; hỗ trợ Zalo</li>
+            </ul>
+          </div>
+          <a class="btn btn-outline" href="https://zalo.me/0972455784" target="_blank" rel="noopener">💬 Nhắn Zalo: 0972.455.784</a>
+        </div>
+
+        <div class="card price-card featured">
+          <div>
+            <span class="tag tag-pro">⭐ TIẾT KIỆM NHẤT</span>
+            <h3>Gói PRO Vĩnh Viễn</h3>
+            <div class="price-val">229.000đ <small>/ trả 1 lần dùng trọn đời</small></div>
+            <ul style="list-style:none;font-size:13.5px;color:#cbd5e1;display:flex;flex-direction:column;gap:7px;margin-top:10px;">
+              <li>✓ Toàn bộ quyền lợi PRO không giới hạn thời gian</li>
+              <li>✓ Cập nhật miễn phí mọi bản mới trọn đời</li>
+              <li>✓ Miễn phí cấp lại Key nếu cài lại Windows</li>
+              <li>✓ Tặng 1 lần kiểm tra máy từ xa 1-1 qua UltraViewer</li>
+              <li>✓ Chiết khấu riêng cho văn phòng / công ty (5–20+ máy)</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary" href="https://zalo.me/0972455784" target="_blank" rel="noopener">👑 Chọn Gói Vĩnh Viễn (Zalo)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:16px;">
+    <div class="container" style="max-width:820px;">
+      <div class="sec-head">
+        <h2>Câu hỏi thường gặp</h2>
+      </div>
+      <details open>
+        <summary>Chuyển Zalo sang ổ D/E có làm mất tin nhắn hay ảnh cũ không?</summary>
+        <p>Không. PC Care Pro sử dụng cầu nối hệ thống <b>NTFS Junction</b> chuẩn của Windows để di chuyển toàn bộ dữ liệu sang ổ D/E và ánh xạ lại đường dẫn cũ, nên Zalo vẫn đọc đủ 100% tin nhắn, hình ảnh và tệp đính kèm như bình thường. Bạn cũng có thể khôi phục về ổ C gốc bất cứ lúc nào.</p>
+      </details>
+      <details>
+        <summary>Nếu lỡ quên mật khẩu Két Khóa Thư Mục hoặc hết hạn PRO thì có mở lại được dữ liệu không?</summary>
+        <p>Hoàn toàn được. Khi khóa thư mục, phần mềm tạo sẵn <b>Mã Khôi Phục Khẩn Cấp (RK-...)</b> kèm nút gửi nhanh vào Zalo Cloud hoặc lưu về Google Drive/Máy. Đặc biệt, tính năng <b>Bỏ khóa thư mục luôn MIỄN PHÍ 100% trọn đời</b> kể cả khi bạn đang ở bản Free.</p>
+      </details>
+      <details>
+        <summary>Phần mềm cập nhật phiên bản mới như thế nào?</summary>
+        <p>PC Care Pro chỉ kết nối duy nhất tới kho phát hành chính thức <code>github.com/tainv2508-ctrl/pccarepro-releases</code>. Khi có bản mới, phần mềm hiện cảnh báo kèm tùy chọn cập nhật 1-Click (có kiểm tra SHA-256) hoặc <b>trì hoãn 7 ngày / 1 tháng / 3 tháng</b>. Quá trình cập nhật giữ nguyên 100% Bản quyền và cấu hình cá nhân.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div style="font-weight:700;color:var(--text);margin-bottom:6px;">PC Care Pro v2.9.7 — Trợ lý chăm sóc &amp; tối ưu Windows</div>
+      <div>
+        Kênh phát hành chính thức: <a href="https://github.com/tainv2508-ctrl/pccarepro-releases" target="_blank" rel="noopener">GitHub Releases</a>
+        &nbsp;·&nbsp; Báo lỗi: <a href="https://github.com/tainv2508-ctrl/pccarepro-releases/issues" target="_blank" rel="noopener">GitHub Issues</a>
+        &nbsp;·&nbsp; Zalo hỗ trợ: <a href="https://zalo.me/0972455784" target="_blank" rel="noopener">0972.455.784</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" onclick="this.classList.remove('show')">
+    <img id="lightboxImg" src="" alt="Preview" />
+  </div>
+
+  <script>
+    function openLightbox(src) {
+      document.getElementById("lightboxImg").src = src;
+      document.getElementById("lightbox").classList.add("show");
+    }
+    function copyHash(elId, btn) {
+      const txt = (document.getElementById(elId) || {}).textContent || "";
+      if (!txt) return;
+      navigator.clipboard.writeText(txt.trim()).then(() => {
+        const old = btn.textContent;
+        btn.textContent = "✅ Đã copy!";
+        setTimeout(() => { btn.textContent = old; }, 1600);
+      }).catch(() => {});
+    }
+  </script>
+</body>
+</html>
