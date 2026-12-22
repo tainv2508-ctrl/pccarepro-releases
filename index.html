@@ -415,11 +415,29 @@
           </div>
         </div>
 
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:16px;">
+          <a href="https://www.virustotal.com/gui/file/7e43981c6267b7ea05e32620f349d694009651969d98d4f86e7efe0b7a381054" target="_blank" rel="noopener" style="display:block;border:1px solid rgba(52,211,153,.35);border-radius:12px;overflow:hidden;background:rgba(15,23,42,.55);text-decoration:none;color:inherit;">
+            <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--border);font-size:13px;font-weight:700;">
+              <span>🛡️ VirusTotal — PCCarePro_Update.zip</span>
+              <span style="color:var(--success);font-size:12px;background:rgba(52,211,153,.14);padding:3px 9px;border-radius:999px;">0/54 Sạch 100%</span>
+            </div>
+            <img src="assets/vt-update-zip.png" alt="Kết quả quét VirusTotal PCCarePro_Update.zip đạt 0/54 sạch tuyệt đối" style="width:100%;display:block;" loading="lazy" />
+          </a>
+
+          <a href="https://www.virustotal.com/gui/file/d51fa6eff25c543c49e52840a009cfde2dfd907e5adae167906d5f980b92cdb1" target="_blank" rel="noopener" style="display:block;border:1px solid var(--border);border-radius:12px;overflow:hidden;background:rgba(15,23,42,.55);text-decoration:none;color:inherit;">
+            <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--border);font-size:13px;font-weight:700;">
+              <span>🛡️ VirusTotal — PCCarePro_Setup.exe</span>
+              <span style="color:var(--accent);font-size:12px;background:rgba(56,189,248,.14);padding:3px 9px;border-radius:999px;">64/68 Hãng lớn báo sạch</span>
+            </div>
+            <img src="assets/vt-setup-exe.png" alt="Kết quả quét VirusTotal PCCarePro_Setup.exe với 64/68 hãng bảo mật lớn báo sạch" style="width:100%;display:block;" loading="lazy" />
+          </a>
+        </div>
+
         <div class="smartscreen-note">
-          <b>ℹ️ Hướng dẫn khi Windows hiện màn hình xanh SmartScreen ở lần chạy đầu:</b><br />
-          Vì phần mềm được phát hành độc lập và chưa mua chứng chỉ ký số trả phí (EV Code Signing), Windows có thể hiển thị cảnh báo
-          <i>"Windows protected your PC"</i>. Bạn có thể tự kiểm tra SHA-256 bằng lệnh <code>certutil -hashfile PCCarePro_Setup.exe SHA256</code>
-          hoặc xem báo cáo VirusTotal phía trên, sau đó bấm <b>More info (Thông tin thêm)</b> &rarr; <b>Run anyway (Vẫn chạy)</b> để cài đặt bình thường.
+          <b>ℹ️ Minh bạch về kết quả VirusTotal &amp; cảnh báo Windows SmartScreen:</b><br />
+          &bull; Bản <code>PCCarePro_Update.zip</code> (chứa toàn bộ lõi phần mềm <b>PC Care Pro</b> giải nén chạy ngay) đạt <b>0/54 sạch tuyệt đối</b> trên VirusTotal.<br />
+          &bull; Bản <code>PCCarePro_Setup.exe</code> là bộ cài 1-Click viết bằng C# / .NET tự giải nén và <b>chưa mua chứng chỉ ký số trả phí (EV Code Signing)</b>, nên 64/68 hãng bảo mật lớn (Microsoft Defender, Kaspersky, Bitdefender, ESET, Avast, CrowdStrike...) đều báo sạch, chỉ 4 engine nhỏ báo nhầm theo cơ chế đoán AI (<i>False Positive: ML:MSIL/Generic</i>). Nếu bạn muốn yên tâm tuyệt đối 0 cảnh báo, có thể tải bản <code>.ZIP</code> Portable phía trên!<br />
+          &bull; Khi mở bộ cài <code>.EXE</code> lần đầu, nếu Windows hiện <i>"Windows protected your PC"</i>, hãy bấm <b>More info (Thông tin thêm)</b> &rarr; <b>Run anyway (Vẫn chạy)</b>.
         </div>
       </div>
     </div>

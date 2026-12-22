@@ -79,11 +79,20 @@ Tải trực tiếp bộ cài đặt chính thức cho Windows 10/11 (64-bit) t�
 
 | Tệp phát hành | Dung lượng | Mã băm SHA-256 | Kiểm tra bảo mật |
 |---|---:|---|---|
-| [**`PCCarePro_Setup.exe`**](../../releases/latest/download/PCCarePro_Setup.exe) *(Khuyên dùng — Cài 1-Click)* | `9.97 MB` | `d51fa6eff25c543c49e52840a009cfde2dfd907e5adae167906d5f980b92cdb1` | [Kiểm tra VirusTotal](https://www.virustotal.com/gui/file/d51fa6eff25c543c49e52840a009cfde2dfd907e5adae167906d5f980b92cdb1) |
-| [**`PCCarePro_Update.zip`**](../../releases/latest/download/PCCarePro_Update.zip) *(Bản Portable / Cập nhật)* | `9.88 MB` | `7e43981c6267b7ea05e32620f349d694009651969d98d4f86e7efe0b7a381054` | [Kiểm tra VirusTotal](https://www.virustotal.com/gui/file/7e43981c6267b7ea05e32620f349d694009651969d98d4f86e7efe0b7a381054) |
+| [**`PCCarePro_Setup.exe`**](../../releases/latest/download/PCCarePro_Setup.exe) *(Khuyên dùng — Cài 1-Click)* | `9.97 MB` | `d51fa6eff25c543c49e52840a009cfde2dfd907e5adae167906d5f980b92cdb1` | [VirusTotal (64/68 sạch)](https://www.virustotal.com/gui/file/d51fa6eff25c543c49e52840a009cfde2dfd907e5adae167906d5f980b92cdb1) |
+| [**`PCCarePro_Update.zip`**](../../releases/latest/download/PCCarePro_Update.zip) *(Bản Portable / Cập nhật)* | `9.88 MB` | `7e43981c6267b7ea05e32620f349d694009651969d98d4f86e7efe0b7a381054` | [VirusTotal (0/54 sạch 100%)](https://www.virustotal.com/gui/file/7e43981c6267b7ea05e32620f349d694009651969d98d4f86e7efe0b7a381054) |
+
+### Ảnh Kết Quả Quét VirusTotal Thực Tế (`v2.9.7`)
+
+| 🛡️ `PCCarePro_Update.zip` — **0/54 Sạch Tuyệt Đối** | 🛡️ `PCCarePro_Setup.exe` — **64/68 Hãng Lớn Báo Sạch** |
+| :---: | :---: |
+| [![VirusTotal PCCarePro_Update.zip](assets/vt-update-zip.png)](https://www.virustotal.com/gui/file/7e43981c6267b7ea05e32620f349d694009651969d98d4f86e7efe0b7a381054) | [![VirusTotal PCCarePro_Setup.exe](assets/vt-setup-exe.png)](https://www.virustotal.com/gui/file/d51fa6eff25c543c49e52840a009cfde2dfd907e5adae167906d5f980b92cdb1) |
 
 > [!NOTE]
-> **Về cảnh báo màn hình xanh Windows SmartScreen:** Vì phiên bản `v2.9.7` được phát hành độc lập và chưa mua chứng chỉ ký số trả phí (EV Code Signing), Windows có thể hiển thị hộp thoại *"Windows protected your PC"* ở lần chạy đầu tiên. Bạn có thể tự đối chiếu mã **SHA-256** bằng lệnh `certutil -hashfile PCCarePro_Setup.exe SHA256`, kiểm tra trên **VirusTotal**, sau đó bấm **More info (Thông tin thêm)** › **Run anyway (Vẫn chạy)** để cài đặt bình thường.
+> **Minh bạch về VirusTotal & Windows SmartScreen:**
+> - Gói **`PCCarePro_Update.zip`** (chứa toàn bộ lõi phần mềm PC Care Pro giải nén chạy ngay) đạt **0/54 sạch 100%** trên VirusTotal.
+> - Bộ cài 1-Click **`PCCarePro_Setup.exe`** được biên dịch bằng C# / .NET tự giải nén và **chưa mua chứng chỉ ký số trả phí (EV Code Signing)**, nên 64/68 hãng bảo mật lớn (*Microsoft Defender, Kaspersky, Bitdefender, ESET, Avast, CrowdStrike...*) đều báo sạch, chỉ 4 engine nhỏ báo nhầm heuristic AI (*False Positive: `ML:MSIL/Generic`*). Nếu muốn yên tâm tuyệt đối 0 cảnh báo, bạn có thể tải trực tiếp bản **`.ZIP` Portable** ở trên.
+> - Khi mở file `.EXE` lần đầu, nếu Windows hiện hộp thoại *"Windows protected your PC"*, hãy bấm **More info (Thông tin thêm)** › **Run anyway (Vẫn chạy)** để cài đặt bình thường.
 
 ## Gói Sử Dụng & Hỗ Trợ
 
