@@ -36,8 +36,8 @@ Mọi thao tác diễn ra trực tiếp trên máy bạn — **không quảng c�
 - 🗂️ **Dò Tìm & Dọn Tệp Trùng Lặp (3-Stage Hash):** Quét chính xác ảnh, video, tài liệu trùng lặp theo mã băm, giữ lại bản gốc để lấy lại hàng chục GB dung lượng.
 - 🛠️ **Cấp Cứu Lỗi Văn Phòng 1-Click:** Sửa nhanh lỗi **đơ Taskbar/màn hình**, **icon trắng/mất ảnh thu nhỏ**, **lỗi máy in mạng LAN**, chủ động **chặn/bật Windows Update**, tự phục hồi tệp hệ thống (`SFC`), **tạo Điểm Khôi Phục** và **sao lưu mã khóa BitLocker** chống màn hình xanh.
 - 🚀 **10 Nút Gạt Tăng Tốc Windows & Quản Lý Khởi Động (Startup) — Miễn phí:** Bật/tắt nhanh các tinh chỉnh tăng tốc và ứng dụng chạy ngầm cùng Windows.
-- 🌐 **Đo Ping, Đổi DNS & Trợ Lý AI:** Đổi nhanh DNS ổn định, hỏi đáp chẩn đoán lỗi cùng **Trợ Lý AI PC Care**, đi kèm **3 giao diện Miễn phí + 6 giao diện VIP** (Hồng Phấn Pastel, Xanh Bạc Hà, Hoàng Gia 24K...).
-- 🔄 **Cập Nhật Tự Động Qua GitHub Releases:** Tự động báo khi có bản mới, xác thực **SHA-256**, hỗ trợ **trì hoãn thông báo 7 ngày / 1 tháng / 3 tháng**, cập nhật trong 3 giây và **giữ nguyên 100% bản quyền & cấu hình**.
+- 🌐 **Đo Ping, Đổi DNS & Trợ Lý AI:** Đổi nhanh DNS ổn định, hỏi đáp chẩn đoán lỗi cùng **Trợ Lý AI PC Care**, đi kèm **trọn bộ 9 giao diện mở miễn phí 100%** (Tối, Sáng, Hoàng Hôn, Hồng Phấn Pastel, Xanh Bạc Hà, Hoàng Gia 24K...).
+- 🔄 **Cập Nhật Tự Động Qua GitHub Releases:** Tự động báo khi có bản mới, hiển thị **thanh tiến trình `%` / `MB/s`**, xác thực **SHA-256**, hỗ trợ **trì hoãn thông báo 7 ngày / 1 tháng / 3 tháng**, cập nhật chạy ẩn hoàn toàn và **giữ nguyên 100% dữ liệu & cấu hình cá nhân**.
 
 <br />
 
@@ -58,8 +58,8 @@ Mọi thao tác diễn ra trực tiếp trên máy bạn — **không quảng c�
       <p align="center"><sub><strong>Dọn Rác Sâu 12 Nhóm</strong> — Chrome, Zalo, CapCut, Telegram... an toàn 100%, giữ lại Thùng rác</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/feature-themes.jpg" alt="6 Giao diện VIP đẹp mắt" width="100%" />
-      <p align="center"><sub><strong>Giao Diện Tiếng Việt Hiện Đại</strong> — 3 giao diện Free &amp; 6 giao diện VIP (Xanh Bạc Hà, Hồng Phấn, Hoàng Gia...)</sub></p>
+      <img src="assets/feature-themes.jpg" alt="9 Giao diện PC Care Pro v3.0.0" width="100%" />
+      <p align="center"><sub><strong>Giao Diện Tiếng Việt Hiện Đại (v3.0.0)</strong> — Trọn bộ 9 giao diện mở miễn phí 100% (Xanh Bạc Hà, Hồng Phấn, Hoàng Gia...)</sub></p>
     </td>
   </tr>
 </table>
@@ -79,14 +79,14 @@ Tải trực tiếp bộ cài đặt chính thức cho Windows 10/11 (64-bit) t�
 
 | Tệp phát hành | Dung lượng | Mã băm SHA-256 | Kiểm tra bảo mật |
 |---|---:|---|---|
-| [**`PCCarePro_Setup.exe`**](../../releases/latest/download/PCCarePro_Setup.exe) *(Khuyên dùng — Cài 1-Click)* | `10.40 MB` | `3291823ad420a96ab5023d3322c2655edd3f457ec471778df9f21c7c0c1f66c4` | [VirusTotal](https://www.virustotal.com/gui/file/3291823ad420a96ab5023d3322c2655edd3f457ec471778df9f21c7c0c1f66c4) |
-| [**`PCCarePro_Update.zip`**](../../releases/latest/download/PCCarePro_Update.zip) *(Bản Portable / Cập nhật)* | `10.31 MB` | `52f5be249ddabc95abf1ca3ea354a16dfdcc73ab4aa51177b48bcffad3bcc2b0` | [VirusTotal](https://www.virustotal.com/gui/file/52f5be249ddabc95abf1ca3ea354a16dfdcc73ab4aa51177b48bcffad3bcc2b0) |
+| [**`PCCarePro_Setup.exe`**](../../releases/latest/download/PCCarePro_Setup.exe) *(Khuyên dùng — Cài 1-Click)* | `10.40 MB` | `7bf016804e64c8ec11140c870477d4c728c35e1b40af62009d5f618f17865759` | [VirusTotal](https://www.virustotal.com/gui/file/7bf016804e64c8ec11140c870477d4c728c35e1b40af62009d5f618f17865759) |
+| [**`PCCarePro_Update.zip`**](../../releases/latest/download/PCCarePro_Update.zip) *(Bản Portable / Cập nhật)* | `10.31 MB` | `0f4a6148bd3825f916d9ae83b38262267dbc6293f1db48218fc7168f6b73b8d7` | [VirusTotal](https://www.virustotal.com/gui/file/0f4a6148bd3825f916d9ae83b38262267dbc6293f1db48218fc7168f6b73b8d7) |
 
 ### Ảnh Kết Quả Quét VirusTotal Thực Tế
 
 | 🛡️ `PCCarePro_Update.zip` — **0/54 Sạch Tuyệt Đối** | 🛡️ `PCCarePro_Setup.exe` — **64/68 Hãng Lớn Báo Sạch** |
 | :---: | :---: |
-| [![VirusTotal PCCarePro_Update.zip](assets/vt-update-zip.png)](https://www.virustotal.com/gui/file/52f5be249ddabc95abf1ca3ea354a16dfdcc73ab4aa51177b48bcffad3bcc2b0) | [![VirusTotal PCCarePro_Setup.exe](assets/vt-setup-exe.png)](https://www.virustotal.com/gui/file/3291823ad420a96ab5023d3322c2655edd3f457ec471778df9f21c7c0c1f66c4) |
+| [![VirusTotal PCCarePro_Update.zip](assets/vt-update-zip.png)](https://www.virustotal.com/gui/file/0f4a6148bd3825f916d9ae83b38262267dbc6293f1db48218fc7168f6b73b8d7) | [![VirusTotal PCCarePro_Setup.exe](assets/vt-setup-exe.png)](https://www.virustotal.com/gui/file/7bf016804e64c8ec11140c870477d4c728c35e1b40af62009d5f618f17865759) |
 
 > [!NOTE]
 > **Minh bạch về VirusTotal & Windows SmartScreen:**
@@ -102,7 +102,7 @@ Nếu phần mềm giúp ích cho công việc của bạn, xin hãy **tặng 1 
 
 | ☕ Ủng Hộ Tác Giả (Donate QR) | 🛠️ Hỗ Trợ 1-1 & Nhận Viết Tool Riêng |
 | :---: | :--- |
-| <img src="assets/donate-qr.png" alt="MB Bank 0050127441003 - NGUYEN VAN TAI" width="210" /><br/>**MB Bank** • STK: `0050127441003`<br/>Chủ TK: **NGUYEN VAN TAI** | • **Hỗ trợ sửa lỗi & tối ưu máy tính 1-1 từ xa** qua UltraViewer.<br/>• **Nhận thiết kế phần mềm / Tool tự động hóa riêng** cho cá nhân, văn phòng, kế toán, doanh nghiệp.<br/>• **Tùy biến PC Care nội bộ** theo thương hiệu Công ty / Phòng IT.<br/><br/>📞 **Zalo trực tiếp:** **`0972.455.784`**<br/>🐞 **Báo lỗi / Góp ý:** [**GitHub Issues**](../../issues) |
+| <img src="assets/donate-qr.png" alt="MB Bank 0050127441003 - NGUYEN VAN TAI" width="210" /><br/>**MB Bank** • STK: `0050127441003`<br/>Chủ TK: **NGUYEN VAN TAI** | • **🛍️ Tham khảo các sản phẩm kinh doanh khác của tác giả tại Facebook:** [**facebook.com/tai.store.plus**](https://www.facebook.com/tai.store.plus)<br/>• **Hỗ trợ sửa lỗi & tối ưu máy tính 1-1 từ xa** qua UltraViewer.<br/>• **Nhận thiết kế phần mềm / Tool tự động hóa riêng** cho cá nhân, văn phòng, kế toán, doanh nghiệp.<br/>• **Tùy biến PC Care nội bộ** theo thương hiệu Công ty / Phòng IT.<br/><br/>📞 **Zalo trực tiếp:** **`0972.455.784`**<br/>🐞 **Báo lỗi / Góp ý:** [**GitHub Issues**](../../issues) |
 
 ## Giấy Phép
 
