@@ -4,13 +4,13 @@
 
 # PC Care Pro
 
-**Trợ lý chăm sóc, cứu ổ C đầy vì Zalo, khóa thư mục mật khẩu & tối ưu Windows 10/11 toàn diện.**
+**Trợ lý chăm sóc, cứu ổ C đầy vì Zalo, khóa thư mục mật khẩu & tối ưu Windows 10/11 — Miễn Phí 100% Trọn Đời.**
 
-[**Trang Chủ (Landing Page)**](https://tainv2508-ctrl.github.io/pccarepro-releases/) · [**Tải Bản Mới Nhất (v2.9.8)**](../../releases/latest) · [**Báo Lỗi / Góp Ý**](../../issues) · **Zalo Hỗ Trợ: `0972.455.784`**
+[**Trang Chủ (Landing Page)**](https://tainv2508-ctrl.github.io/pccarepro-releases/) · [**Tải Bản Mới Nhất (v3.0.0)**](../../releases/latest) · [**Ủng Hộ Tác Giả (Donate)**](#ủng-hộ-tác-giả--hợp-tác) · **Zalo Hỗ Trợ / Đặt Tool: `0972.455.784`**
 
 <br />
 
-<img src="assets/hero-dashboard.jpg" alt="PC Care Pro v2.9.8 Dashboard" width="100%" />
+<img src="assets/hero-dashboard.jpg" alt="PC Care Pro v3.0.0 Dashboard" width="100%" />
 
 </div>
 
@@ -73,20 +73,20 @@ Mọi thao tác diễn ra trực tiếp trên máy bạn — **không quảng c�
 | **Dung lượng trống** | ~40 MB | ~100 MB (SSD) |
 | **Quyền chạy** | Tài khoản người dùng chuẩn | Tự hỏi quyền Admin (UAC) chỉ khi cần sửa lỗi hệ thống |
 
-## Tải Về & Xác Thực An Toàn (v2.9.8)
+## Tải Về & Xác Thực An Toàn (v3.0.0 — Miễn Phí 100%)
 
 Tải trực tiếp bộ cài đặt chính thức cho Windows 10/11 (64-bit) từ [**GitHub Releases**](../../releases/latest):
 
 | Tệp phát hành | Dung lượng | Mã băm SHA-256 | Kiểm tra bảo mật |
 |---|---:|---|---|
-| [**`PCCarePro_Setup.exe`**](../../releases/latest/download/PCCarePro_Setup.exe) *(Khuyên dùng — Cài 1-Click)* | `9.98 MB` | `94e50324df93fb0420c10b3536019436382ef229ee077162b4ab6f0ef6f6a56f` | [VirusTotal (64/68 sạch)](https://www.virustotal.com/gui/file/94e50324df93fb0420c10b3536019436382ef229ee077162b4ab6f0ef6f6a56f) |
-| [**`PCCarePro_Update.zip`**](../../releases/latest/download/PCCarePro_Update.zip) *(Bản Portable / Cập nhật)* | `9.88 MB` | `77a6efd183867893df3dd8aad0dbdb89569049b38685395459d51276ee5b8079` | [VirusTotal (0/54 sạch 100%)](https://www.virustotal.com/gui/file/77a6efd183867893df3dd8aad0dbdb89569049b38685395459d51276ee5b8079) |
+| [**`PCCarePro_Setup.exe`**](../../releases/latest/download/PCCarePro_Setup.exe) *(Khuyên dùng — Cài 1-Click)* | `10.40 MB` | `3291823ad420a96ab5023d3322c2655edd3f457ec471778df9f21c7c0c1f66c4` | [VirusTotal](https://www.virustotal.com/gui/file/3291823ad420a96ab5023d3322c2655edd3f457ec471778df9f21c7c0c1f66c4) |
+| [**`PCCarePro_Update.zip`**](../../releases/latest/download/PCCarePro_Update.zip) *(Bản Portable / Cập nhật)* | `10.31 MB` | `52f5be249ddabc95abf1ca3ea354a16dfdcc73ab4aa51177b48bcffad3bcc2b0` | [VirusTotal](https://www.virustotal.com/gui/file/52f5be249ddabc95abf1ca3ea354a16dfdcc73ab4aa51177b48bcffad3bcc2b0) |
 
-### Ảnh Kết Quả Quét VirusTotal Thực Tế (`v2.9.8`)
+### Ảnh Kết Quả Quét VirusTotal Thực Tế
 
 | 🛡️ `PCCarePro_Update.zip` — **0/54 Sạch Tuyệt Đối** | 🛡️ `PCCarePro_Setup.exe` — **64/68 Hãng Lớn Báo Sạch** |
 | :---: | :---: |
-| [![VirusTotal PCCarePro_Update.zip](assets/vt-update-zip.png)](https://www.virustotal.com/gui/file/77a6efd183867893df3dd8aad0dbdb89569049b38685395459d51276ee5b8079) | [![VirusTotal PCCarePro_Setup.exe](assets/vt-setup-exe.png)](https://www.virustotal.com/gui/file/94e50324df93fb0420c10b3536019436382ef229ee077162b4ab6f0ef6f6a56f) |
+| [![VirusTotal PCCarePro_Update.zip](assets/vt-update-zip.png)](https://www.virustotal.com/gui/file/52f5be249ddabc95abf1ca3ea354a16dfdcc73ab4aa51177b48bcffad3bcc2b0) | [![VirusTotal PCCarePro_Setup.exe](assets/vt-setup-exe.png)](https://www.virustotal.com/gui/file/3291823ad420a96ab5023d3322c2655edd3f457ec471778df9f21c7c0c1f66c4) |
 
 > [!NOTE]
 > **Minh bạch về VirusTotal & Windows SmartScreen:**
@@ -94,14 +94,17 @@ Tải trực tiếp bộ cài đặt chính thức cho Windows 10/11 (64-bit) t�
 > - Bộ cài 1-Click **`PCCarePro_Setup.exe`** được biên dịch bằng C# / .NET tự giải nén và **chưa mua chứng chỉ ký số trả phí (EV Code Signing)**, nên 64/68 hãng bảo mật lớn (*Microsoft Defender, Kaspersky, Bitdefender, ESET, Avast, CrowdStrike...*) đều báo sạch, chỉ 4 engine nhỏ báo nhầm heuristic AI (*False Positive: `ML:MSIL/Generic`*). Nếu muốn yên tâm tuyệt đối 0 cảnh báo, bạn có thể tải trực tiếp bản **`.ZIP` Portable** ở trên.
 > - Khi mở file `.EXE` lần đầu, nếu Windows hiện hộp thoại *"Windows protected your PC"*, hãy bấm **More info (Thông tin thêm)** › **Run anyway (Vẫn chạy)** để cài đặt bình thường.
 
-## Gói Sử Dụng & Hỗ Trợ
+## Ủng Hộ Tác Giả & Hợp Tác
 
-- 🆓 **Bản Miễn Phí (Free trọn đời):** Tặng sẵn **7 ngày trải nghiệm đầy đủ tính năng PRO** cho máy cài mới. Sau 7 ngày vẫn dùng **miễn phí trọn đời**: *Chuyển Zalo sang ổ D/E, 10 nút gạt tăng tốc Windows, Quản lý ứng dụng khởi động, Top 5 ứng dụng ngốn RAM, Quét tệp nặng & Mở khóa thư mục đã khóa*.
-- ✨ **Gói PRO 1 Năm:** `79.000đ / năm` *(mở khóa 100% tính năng PRO + cập nhật miễn phí trong 1 năm)*.
-- 👑 **Gói PRO Vĩnh Viễn:** `229.000đ` *(trả 1 lần dùng trọn đời + cập nhật mọi bản mới miễn phí + tặng 1 lần kiểm tra máy từ xa 1-1 qua UltraViewer)*.
+Từ phiên bản **v3.0.0**, toàn bộ tính năng của **PC Care Pro** được mở **MIỄN PHÍ 100% TRỌN ĐỜI** cho cộng đồng (không giới hạn thời gian, không cần Key, không quảng cáo).
 
-## Giấy Phép & Liên Hệ
+Nếu phần mềm giúp ích cho công việc của bạn, xin hãy **tặng 1 ⭐ Star trên GitHub**, **chia sẻ cho đồng nghiệp/bạn bè**, hoặc mời tác giả 1 ly cà phê ☕ để có thêm động lực phát triển các bản cập nhật tiếp theo:
 
-**Phần mềm đóng gói độc quyền (Closed-Source Freemium) — All Rights Reserved.**  
-Người dùng được tải miễn phí từ kênh phát hành chính thức. Nghiêm cấm chỉnh sửa, đóng gói lại hoặc phân phối trái phép.  
-Gặp lỗi hoặc cần góp ý tính năng? Tạo ticket tại [**GitHub Issues**](../../issues) hoặc nhắn trực tiếp **Zalo Hỗ Trợ Kỹ Thuật: `0972.455.784`**.
+| ☕ Ủng Hộ Tác Giả (Donate QR) | 🛠️ Hỗ Trợ 1-1 & Nhận Viết Tool Riêng |
+| :---: | :--- |
+| <img src="assets/donate-qr.png" alt="MB Bank 0050127441003 - NGUYEN VAN TAI" width="210" /><br/>**MB Bank** • STK: `0050127441003`<br/>Chủ TK: **NGUYEN VAN TAI** | • **Hỗ trợ sửa lỗi & tối ưu máy tính 1-1 từ xa** qua UltraViewer.<br/>• **Nhận thiết kế phần mềm / Tool tự động hóa riêng** cho cá nhân, văn phòng, kế toán, doanh nghiệp.<br/>• **Tùy biến PC Care nội bộ** theo thương hiệu Công ty / Phòng IT.<br/><br/>📞 **Zalo trực tiếp:** **`0972.455.784`**<br/>🐞 **Báo lỗi / Góp ý:** [**GitHub Issues**](../../issues) |
+
+## Giấy Phép
+
+**Phần mềm miễn phí cho cộng đồng (Freeware — Closed-Source) — All Rights Reserved.**  
+Người dùng cá nhân được tải và sử dụng miễn phí 100% từ kênh phát hành chính thức. Nghiêm cấm chỉnh sửa, chèn mã độc hoặc đóng gói phân phối lại trái phép.
