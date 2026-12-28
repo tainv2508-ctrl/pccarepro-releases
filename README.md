@@ -79,14 +79,14 @@ Tải trực tiếp bộ cài đặt chính thức cho Windows 10/11 (64-bit) t�
 
 | Tệp phát hành | Dung lượng | Mã băm SHA-256 | Kiểm tra bảo mật |
 |---|---:|---|---|
-| [**`PCCarePro_Setup.exe`**](../../releases/latest/download/PCCarePro_Setup.exe) *(Khuyên dùng — Cài 1-Click)* | `10.40 MB` | `7bf016804e64c8ec11140c870477d4c728c35e1b40af62009d5f618f17865759` | [VirusTotal](https://www.virustotal.com/gui/file/7bf016804e64c8ec11140c870477d4c728c35e1b40af62009d5f618f17865759) |
+| [**`PCCarePro_Setup.exe`**](../../releases/latest/download/PCCarePro_Setup.exe) *(Khuyên dùng — Cài 1-Click)* | `10.40 MB` | `ad9682272825febbc765382cf8d4af107444f4151138cb06b6fb91c29db5c4d5` | [VirusTotal](https://www.virustotal.com/gui/file/ad9682272825febbc765382cf8d4af107444f4151138cb06b6fb91c29db5c4d5) |
 | [**`PCCarePro_Update.zip`**](../../releases/latest/download/PCCarePro_Update.zip) *(Bản Portable / Cập nhật)* | `10.31 MB` | `0f4a6148bd3825f916d9ae83b38262267dbc6293f1db48218fc7168f6b73b8d7` | [VirusTotal](https://www.virustotal.com/gui/file/0f4a6148bd3825f916d9ae83b38262267dbc6293f1db48218fc7168f6b73b8d7) |
 
 ### Ảnh Kết Quả Quét VirusTotal Thực Tế
 
 | 🛡️ `PCCarePro_Update.zip` — **0/54 Sạch Tuyệt Đối** | 🛡️ `PCCarePro_Setup.exe` — **64/68 Hãng Lớn Báo Sạch** |
 | :---: | :---: |
-| [![VirusTotal PCCarePro_Update.zip](assets/vt-update-zip.png)](https://www.virustotal.com/gui/file/0f4a6148bd3825f916d9ae83b38262267dbc6293f1db48218fc7168f6b73b8d7) | [![VirusTotal PCCarePro_Setup.exe](assets/vt-setup-exe.png)](https://www.virustotal.com/gui/file/7bf016804e64c8ec11140c870477d4c728c35e1b40af62009d5f618f17865759) |
+| [![VirusTotal PCCarePro_Update.zip](assets/vt-update-zip.png)](https://www.virustotal.com/gui/file/0f4a6148bd3825f916d9ae83b38262267dbc6293f1db48218fc7168f6b73b8d7) | [![VirusTotal PCCarePro_Setup.exe](assets/vt-setup-exe.png)](https://www.virustotal.com/gui/file/ad9682272825febbc765382cf8d4af107444f4151138cb06b6fb91c29db5c4d5) |
 
 > [!NOTE]
 > **Minh bạch về VirusTotal & Windows SmartScreen:**
