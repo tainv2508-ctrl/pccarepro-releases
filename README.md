@@ -6,11 +6,11 @@
 
 **Trợ lý chăm sóc, cứu ổ C đầy vì Zalo, khóa thư mục mật khẩu & tối ưu Windows 10/11 toàn diện.**
 
-[**Trang Chủ (Landing Page)**](https://tainv2508-ctrl.github.io/pccarepro-releases/) · [**Tải Bản Mới Nhất (v2.9.7)**](../../releases/latest) · [**Báo Lỗi / Góp Ý**](../../issues) · **Zalo Hỗ Trợ: `0972.455.784`**
+[**Trang Chủ (Landing Page)**](https://tainv2508-ctrl.github.io/pccarepro-releases/) · [**Tải Bản Mới Nhất (v2.9.8)**](../../releases/latest) · [**Báo Lỗi / Góp Ý**](../../issues) · **Zalo Hỗ Trợ: `0972.455.784`**
 
 <br />
 
-<img src="assets/hero-dashboard.jpg" alt="PC Care Pro v2.9.7 Dashboard" width="100%" />
+<img src="assets/hero-dashboard.jpg" alt="PC Care Pro v2.9.8 Dashboard" width="100%" />
 
 </div>
 
@@ -73,20 +73,20 @@ Mọi thao tác diễn ra trực tiếp trên máy bạn — **không quảng c�
 | **Dung lượng trống** | ~40 MB | ~100 MB (SSD) |
 | **Quyền chạy** | Tài khoản người dùng chuẩn | Tự hỏi quyền Admin (UAC) chỉ khi cần sửa lỗi hệ thống |
 
-## Tải Về & Xác Thực An Toàn (v2.9.7)
+## Tải Về & Xác Thực An Toàn (v2.9.8)
 
 Tải trực tiếp bộ cài đặt chính thức cho Windows 10/11 (64-bit) từ [**GitHub Releases**](../../releases/latest):
 
 | Tệp phát hành | Dung lượng | Mã băm SHA-256 | Kiểm tra bảo mật |
 |---|---:|---|---|
-| [**`PCCarePro_Setup.exe`**](../../releases/latest/download/PCCarePro_Setup.exe) *(Khuyên dùng — Cài 1-Click)* | `9.97 MB` | `d51fa6eff25c543c49e52840a009cfde2dfd907e5adae167906d5f980b92cdb1` | [VirusTotal (64/68 sạch)](https://www.virustotal.com/gui/file/d51fa6eff25c543c49e52840a009cfde2dfd907e5adae167906d5f980b92cdb1) |
-| [**`PCCarePro_Update.zip`**](../../releases/latest/download/PCCarePro_Update.zip) *(Bản Portable / Cập nhật)* | `9.88 MB` | `7e43981c6267b7ea05e32620f349d694009651969d98d4f86e7efe0b7a381054` | [VirusTotal (0/54 sạch 100%)](https://www.virustotal.com/gui/file/7e43981c6267b7ea05e32620f349d694009651969d98d4f86e7efe0b7a381054) |
+| [**`PCCarePro_Setup.exe`**](../../releases/latest/download/PCCarePro_Setup.exe) *(Khuyên dùng — Cài 1-Click)* | `9.97 MB` | `732d5a72f4d4e678896a6497543dca6de5f410ecbf72ab0b06257892c73711de` | [VirusTotal (64/68 sạch)](https://www.virustotal.com/gui/file/732d5a72f4d4e678896a6497543dca6de5f410ecbf72ab0b06257892c73711de) |
+| [**`PCCarePro_Update.zip`**](../../releases/latest/download/PCCarePro_Update.zip) *(Bản Portable / Cập nhật)* | `9.88 MB` | `d3ba4ab01c8a4c2257e7e0358b38e0ed87981e651d568826ea53fd81178fb6ea` | [VirusTotal (0/54 sạch 100%)](https://www.virustotal.com/gui/file/d3ba4ab01c8a4c2257e7e0358b38e0ed87981e651d568826ea53fd81178fb6ea) |
 
-### Ảnh Kết Quả Quét VirusTotal Thực Tế (`v2.9.7`)
+### Ảnh Kết Quả Quét VirusTotal Thực Tế (`v2.9.8`)
 
 | 🛡️ `PCCarePro_Update.zip` — **0/54 Sạch Tuyệt Đối** | 🛡️ `PCCarePro_Setup.exe` — **64/68 Hãng Lớn Báo Sạch** |
 | :---: | :---: |
-| [![VirusTotal PCCarePro_Update.zip](assets/vt-update-zip.png)](https://www.virustotal.com/gui/file/7e43981c6267b7ea05e32620f349d694009651969d98d4f86e7efe0b7a381054) | [![VirusTotal PCCarePro_Setup.exe](assets/vt-setup-exe.png)](https://www.virustotal.com/gui/file/d51fa6eff25c543c49e52840a009cfde2dfd907e5adae167906d5f980b92cdb1) |
+| [![VirusTotal PCCarePro_Update.zip](assets/vt-update-zip.png)](https://www.virustotal.com/gui/file/d3ba4ab01c8a4c2257e7e0358b38e0ed87981e651d568826ea53fd81178fb6ea) | [![VirusTotal PCCarePro_Setup.exe](assets/vt-setup-exe.png)](https://www.virustotal.com/gui/file/732d5a72f4d4e678896a6497543dca6de5f410ecbf72ab0b06257892c73711de) |
 
 > [!NOTE]
 > **Minh bạch về VirusTotal & Windows SmartScreen:**
