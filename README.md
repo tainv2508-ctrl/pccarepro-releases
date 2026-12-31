@@ -6,11 +6,11 @@
 
 **Trợ lý chăm sóc, cứu ổ C đầy vì Zalo, khóa thư mục mật khẩu & tối ưu Windows 10/11 — Miễn Phí 100% Trọn Đời.**
 
-[**Trang Chủ (Landing Page)**](https://tainv2508-ctrl.github.io/pccarepro-releases/) · [**Tải Bản Mới Nhất (v3.0.0)**](../../releases/latest) · [**Ủng Hộ Tác Giả (Donate)**](#ủng-hộ-tác-giả--hợp-tác) · **Zalo Hỗ Trợ / Đặt Tool: `0972.455.784`**
+[**Trang Chủ (Landing Page)**](https://tainv2508-ctrl.github.io/pccarepro-releases/) · [**Tải Bản Mới Nhất (v3.1.0)**](../../releases/latest) · [**Ủng Hộ Tác Giả (Donate)**](#ủng-hộ-tác-giả--hợp-tác) · **Zalo Hỗ Trợ / Đặt Tool: `0972.455.784`**
 
 <br />
 
-<img src="assets/hero-dashboard.jpg" alt="PC Care Pro v3.0.0 Dashboard" width="100%" />
+<img src="assets/hero-dashboard.jpg" alt="PC Care Pro v3.1.0 Dashboard" width="100%" />
 
 </div>
 
@@ -31,12 +31,12 @@ Mọi thao tác diễn ra trực tiếp trên máy bạn — **không quảng c�
 
 - 💬 **Chuyển trọn bộ Zalo từ ổ C sang ổ D/E (NTFS Junction) — Miễn phí:** Giải phóng ngay hàng chục GB ổ C mà **giữ nguyên 100% lịch sử tin nhắn, hình ảnh và tệp đã nhận** như chưa từng di chuyển.
 - 🔒 **Két Khóa Thư Mục Riêng Tư Bằng Mật Khẩu:** Mã hóa chuẩn bảo mật (`PBKDF2-HMAC-SHA256` + `BLAKE2b`), giữ biểu tượng **Ổ khóa ngay ngoài File Explorer** (click đúp là nhập mật khẩu mở ngay), cấp **Mã Khôi Phục Khẩn Cấp (`RK-...`)** hỗ trợ gửi thẳng vào **Zalo Cloud / Google Drive**. *Cam kết: Việc mở khóa thư mục đã khóa **MIỄN PHÍ 100% trọn đời**.*
-- ⚡ **Tối Ưu Toàn Diện (1-Click) & Tự Cứu RAM 24/7:** Giải phóng RAM nhàn rỗi an toàn không làm tắt app đang mở, theo dõi cấu hình phần cứng, nhiệt độ GPU, độ bền Pin và **chống mòn ổ cứng SSD**.
-- 🧹 **Dọn Rác Sâu 12 Nhóm An Toàn:** Quét sạch tệp tạm Windows, cache Chrome/Edge/Cốc Cốc, **Zalo, CapCut, Telegram, Teams/Zoom**... Tự nhận diện ứng dụng đang mở để tránh lỗi trình duyệt và **mặc định giữ lại Thùng rác**.
+- ⚡ **Tối Ưu Nhanh (1-Click) & Tự Cứu RAM 24/7:** Điểm sức khỏe đo từ thông số phần cứng thật (RAM, dung lượng trống ổ C, SSD S.M.A.R.T, TRIM, độ chai Pin), giải phóng bộ đệm RAM nhàn rỗi an toàn không tắt app đang mở và **chống mòn ổ cứng SSD**.
+- 🧹 **Dọn Rác An Toàn 11 Nhóm:** Quét sạch tệp tạm Windows, cache Chrome/Edge/Cốc Cốc, **Zalo, CapCut, Telegram, Teams/Zoom**... (không xóa Windows Prefetch để giữ tốc độ mở app), tự gom gọn mục `0.0 MB` và **mặc định giữ lại Thùng rác**.
 - 🗂️ **Dò Tìm & Dọn Tệp Trùng Lặp (3-Stage Hash):** Quét chính xác ảnh, video, tài liệu trùng lặp theo mã băm, giữ lại bản gốc để lấy lại hàng chục GB dung lượng.
 - 🛠️ **Cấp Cứu Lỗi Văn Phòng 1-Click:** Sửa nhanh lỗi **đơ Taskbar/màn hình**, **icon trắng/mất ảnh thu nhỏ**, **lỗi máy in mạng LAN**, chủ động **chặn/bật Windows Update**, tự phục hồi tệp hệ thống (`SFC`), **tạo Điểm Khôi Phục** và **sao lưu mã khóa BitLocker** chống màn hình xanh.
-- 🚀 **10 Nút Gạt Tăng Tốc Windows & Quản Lý Khởi Động (Startup) — Miễn phí:** Bật/tắt nhanh các tinh chỉnh tăng tốc và ứng dụng chạy ngầm cùng Windows.
-- 🌐 **Đo Ping, Đổi DNS & Trợ Lý AI:** Đổi nhanh DNS ổn định, hỏi đáp chẩn đoán lỗi cùng **Trợ Lý AI PC Care**, đi kèm **trọn bộ 9 giao diện mở miễn phí 100%** (Tối, Sáng, Hoàng Hôn, Hồng Phấn Pastel, Xanh Bạc Hà, Hoàng Gia 24K...).
+- 🚀 **10 Nút Gạt Tối Ưu Windows & Quản Lý Khởi Động (Startup) — Miễn phí:** Bật/tắt nhanh các tinh chỉnh tăng tốc và ứng dụng chạy ngầm cùng Windows.
+- 🌐 **Đo Ping, Đổi DNS & Chẩn Đoán Nhanh Offline:** Đổi nhanh DNS ổn định, chẩn đoán tình trạng máy trực tiếp kèm 5 câu hỏi FAQ trọng tâm và **giao diện Windows 11 Fluent (Tối & Sáng) + 9 chủ đề màu mở miễn phí 100%**.
 - 🔄 **Cập Nhật Tự Động Qua GitHub Releases:** Tự động báo khi có bản mới, hiển thị **thanh tiến trình `%` / `MB/s`**, xác thực **SHA-256**, hỗ trợ **trì hoãn thông báo 7 ngày / 1 tháng / 3 tháng**, cập nhật chạy ẩn hoàn toàn và **giữ nguyên 100% dữ liệu & cấu hình cá nhân**.
 
 <br />
@@ -54,12 +54,12 @@ Mọi thao tác diễn ra trực tiếp trên máy bạn — **không quảng c�
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/feature-cleaner.jpg" alt="Dọn rác sâu 12 nhóm" width="100%" />
-      <p align="center"><sub><strong>Dọn Rác Sâu 12 Nhóm</strong> — Chrome, Zalo, CapCut, Telegram... an toàn 100%, giữ lại Thùng rác</sub></p>
+      <img src="assets/feature-cleaner.jpg" alt="Dọn rác an toàn 11 nhóm" width="100%" />
+      <p align="center"><sub><strong>Dọn Rác An Toàn 11 Nhóm</strong> — Chrome, Zalo, CapCut, Telegram... bỏ Prefetch, gom gọn mục 0.0 MB</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/feature-themes.jpg" alt="9 Giao diện PC Care Pro v3.0.0" width="100%" />
-      <p align="center"><sub><strong>Giao Diện Tiếng Việt Hiện Đại (v3.0.0)</strong> — Trọn bộ 9 giao diện mở miễn phí 100% (Xanh Bạc Hà, Hồng Phấn, Hoàng Gia...)</sub></p>
+      <img src="assets/feature-themes.jpg" alt="Giao diện Windows 11 Fluent v3.1.0" width="100%" />
+      <p align="center"><sub><strong>Giao Diện Windows 11 Fluent (v3.1.0)</strong> — Tối &amp; Sáng gọn gàng dịu mắt, mở miễn phí 9 chủ đề màu</sub></p>
     </td>
   </tr>
 </table>
@@ -73,20 +73,20 @@ Mọi thao tác diễn ra trực tiếp trên máy bạn — **không quảng c�
 | **Dung lượng trống** | ~40 MB | ~100 MB (SSD) |
 | **Quyền chạy** | Tài khoản người dùng chuẩn | Tự hỏi quyền Admin (UAC) chỉ khi cần sửa lỗi hệ thống |
 
-## Tải Về & Xác Thực An Toàn (v3.0.0 — Miễn Phí 100%)
+## Tải Về & Xác Thực An Toàn (v3.1.0 — Miễn Phí 100%)
 
 Tải trực tiếp bộ cài đặt chính thức cho Windows 10/11 (64-bit) từ [**GitHub Releases**](../../releases/latest):
 
 | Tệp phát hành | Dung lượng | Mã băm SHA-256 | Kiểm tra bảo mật |
 |---|---:|---|---|
-| [**`PCCarePro_Setup.exe`**](../../releases/latest/download/PCCarePro_Setup.exe) *(Khuyên dùng — Cài 1-Click)* | `10.40 MB` | `ad9682272825febbc765382cf8d4af107444f4151138cb06b6fb91c29db5c4d5` | [VirusTotal](https://www.virustotal.com/gui/file/ad9682272825febbc765382cf8d4af107444f4151138cb06b6fb91c29db5c4d5) |
-| [**`PCCarePro_Update.zip`**](../../releases/latest/download/PCCarePro_Update.zip) *(Bản Portable / Cập nhật)* | `10.31 MB` | `0f4a6148bd3825f916d9ae83b38262267dbc6293f1db48218fc7168f6b73b8d7` | [VirusTotal](https://www.virustotal.com/gui/file/0f4a6148bd3825f916d9ae83b38262267dbc6293f1db48218fc7168f6b73b8d7) |
+| [**`PCCarePro_Setup.exe`**](../../releases/latest/download/PCCarePro_Setup.exe) *(Khuyên dùng — Cài 1-Click)* | `10.40 MB` | `f06d13c5a2cc0da884358053008f4c6d5c1978b5f97b803a57543a8eba0f3015` | [VirusTotal](https://www.virustotal.com/gui/file/f06d13c5a2cc0da884358053008f4c6d5c1978b5f97b803a57543a8eba0f3015) |
+| [**`PCCarePro_Update.zip`**](../../releases/latest/download/PCCarePro_Update.zip) *(Bản Portable / Cập nhật)* | `10.31 MB` | `7c8449a21d73c0e2c52cc85237854965b1fae04703c15734d3177421248a0bee` | [VirusTotal](https://www.virustotal.com/gui/file/7c8449a21d73c0e2c52cc85237854965b1fae04703c15734d3177421248a0bee) |
 
 ### Ảnh Kết Quả Quét VirusTotal Thực Tế
 
 | 🛡️ `PCCarePro_Update.zip` — **0/54 Sạch Tuyệt Đối** | 🛡️ `PCCarePro_Setup.exe` — **64/68 Hãng Lớn Báo Sạch** |
 | :---: | :---: |
-| [![VirusTotal PCCarePro_Update.zip](assets/vt-update-zip.png)](https://www.virustotal.com/gui/file/0f4a6148bd3825f916d9ae83b38262267dbc6293f1db48218fc7168f6b73b8d7) | [![VirusTotal PCCarePro_Setup.exe](assets/vt-setup-exe.png)](https://www.virustotal.com/gui/file/ad9682272825febbc765382cf8d4af107444f4151138cb06b6fb91c29db5c4d5) |
+| [![VirusTotal PCCarePro_Update.zip](assets/vt-update-zip.png)](https://www.virustotal.com/gui/file/7c8449a21d73c0e2c52cc85237854965b1fae04703c15734d3177421248a0bee) | [![VirusTotal PCCarePro_Setup.exe](assets/vt-setup-exe.png)](https://www.virustotal.com/gui/file/f06d13c5a2cc0da884358053008f4c6d5c1978b5f97b803a57543a8eba0f3015) |
 
 > [!NOTE]
 > **Minh bạch về VirusTotal & Windows SmartScreen:**
